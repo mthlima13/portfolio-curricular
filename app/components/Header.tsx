@@ -58,7 +58,7 @@ export default function Header() {
             }`}
           >
             <span className="bg-linear-to-r from-indigo-600 to-indigo-400 bg-clip-text text-transparent">
-              Portfolio
+              Matheus Fellipe
             </span>
           </a>
           <ul className="hidden md:flex gap-6 items-center">

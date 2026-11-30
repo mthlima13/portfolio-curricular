@@ -1,63 +1,37 @@
-"use client";
-
-import { useInView } from "../hooks/useInView";
-
 export default function About() {
-  const { ref, inView } = useInView<HTMLElement>();
-
   return (
-    <section id="sobre" ref={ref} className="py-20 px-4 bg-white">
+    <section id="sobre" className="py-20 px-4 bg-white">
       <div className="max-w-4xl mx-auto">
         <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
           <span className="gradient-text">Sobre Mim</span>
         </h2>
         <div className="space-y-6 text-lg text-(--text-muted)">
-          {/* par. 1 — entra da esquerda */}
-          <p
-            className={`transition-all duration-700 delay-[0ms] ${
-              inView ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
-            }`}
-          >
+          {/* par. 1 */}
+          <p>
             Olá! Sou <strong className="text-foreground">Matheus Fellipe Fernandes Lima</strong>, profissional da área de Tecnologia da Informação, formado em{" "}
             <strong className="text-foreground">Análise e Desenvolvimento de Sistemas</strong> e atualmente cursando{" "}
             <strong className="text-foreground">Ciência da Computação</strong>, com foco no desenvolvimento de software e na construção de soluções tecnológicas.
           </p>
-          {/* par. 2 — entra da direita */}
-          <p
-            className={`transition-all duration-700 delay-[150ms] ${
-              inView ? "opacity-100 translate-x-0" : "opacity-0 translate-x-10"
-            }`}
-          >
+          {/* par. 2 */}
+          <p>
             Tenho conhecimentos em{" "}
             <strong className="text-foreground">Java, Spring Boot, desenvolvimento de APIs REST, programação orientada a objetos, bancos de dados SQL e NoSQL, Git e integração entre sistemas</strong>.
             Também possuo habilidades no desenvolvimento frontend, utilizando{" "}
             <strong className="text-foreground">Next.js, React e TypeScript</strong>, o que me permite trabalhar tanto na construção de interfaces modernas e responsivas quanto na implementação de funcionalidades no backend.
           </p>
-          {/* par. 3 — entra de baixo */}
-          <p
-            className={`transition-all duration-700 delay-[300ms] ${
-              inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-            }`}
-          >
+          {/* par. 3 */}
+          <p>
             Venho aplicando meus conhecimentos em projetos próprios e no desenvolvimento de soluções práticas para meu portfólio, explorando boas práticas de programação, organização de código, persistência de dados e integração entre frontend e backend.
             Além disso, minha experiência profissional em TI contribui para minha capacidade de analisar problemas, buscar soluções eficientes e compreender as necessidades dos usuários.
           </p>
-          {/* par. 4 — entra da esquerda com fade */}
-          <p
-            className={`transition-all duration-700 delay-[450ms] ${
-              inView ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
-            }`}
-          >
+          {/* par. 4 */}
+          <p>
             Sou uma pessoa dedicada, proativa, curiosa e comprometida com o aprendizado contínuo. Gosto de enfrentar desafios, explorar novas tecnologias e transformar ideias em soluções funcionais.
             Atualmente, busco uma oportunidade na área de desenvolvimento de software, especialmente com foco em{" "}
             <strong className="text-foreground">backend Java</strong>, na qual possa contribuir com meus conhecimentos, adquirir experiência profissional na área e evoluir junto à equipe.
           </p>
 
-          <div
-            className={`mt-10 transition-all duration-700 delay-[600ms] ${
-              inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-            }`}
-          >
+          <div className="mt-10">
             <h3 className="text-2xl md:text-3xl font-semibold text-foreground mb-5">
               Experiência Profissional
             </h3>
