@@ -92,7 +92,7 @@ export default function Hero() {
           >
             <div className="relative w-64 h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden shadow-xl">
               <Image
-                src="/curriculo.png"
+                src="/curriculo.jpg"
                 alt="Foto de Matheus Fellipe Fernandes Lima"
                 fill
                 className="object-cover object-top"

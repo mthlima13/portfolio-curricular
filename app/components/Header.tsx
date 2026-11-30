@@ -27,6 +27,7 @@ export default function Header() {
     { label: "Sobre", id: "sobre" },
     { label: "Tecnologias", id: "tecnologias" },
     { label: "Projetos", id: "projetos" },
+    { label: "Sites", id: "sites" },
     { label: "Contato", id: "contato" },
   ];
 
@@ -76,6 +77,15 @@ export default function Header() {
               </li>
             ))}
           </ul>
+          <a
+            href="#sites"
+            onClick={(e) => handleNavClick(e, "sites")}
+            className={`hidden md:inline-flex items-center gap-2 px-4 py-2 ml-6 bg-green-500 text-white text-sm font-semibold rounded-lg hover:bg-green-600 transition-colors duration-300 ${
+              mounted ? "opacity-100" : "opacity-0"
+            }`}
+          >
+            🌐 Quero um site
+          </a>
           <div className="md:hidden">
             <button
               onClick={() => setMenuOpen(!menuOpen)}

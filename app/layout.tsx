@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from "./lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Matheus Fellipe | Desenvolvedor Backend Java & Fullstack",
-  description:
-    "Portfolio de Matheus Fellipe Fernandes Lima — desenvolvedor backend Java com Spring Boot, APIs REST, SQL/NoSQL, Next.js e TypeScript. Formado em ADS, cursando Ciência da Computação.",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   keywords: [
     "desenvolvedor java",
     "spring boot",
@@ -27,20 +28,28 @@ export const metadata: Metadata = {
     "APIs REST",
     "portfolio",
     "Matheus Fellipe",
+    "criação de sites",
+    "criar site",
+    "site para pequenas empresas",
+    "landing page",
+    "desenvolvedor freelancer",
   ],
   authors: [{ name: "Matheus Fellipe Fernandes Lima" }],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Matheus Fellipe | Desenvolvedor Backend Java & Fullstack",
-    description:
-      "Portfolio de Matheus Fellipe — desenvolvedor backend Java com Spring Boot, APIs REST, Next.js e TypeScript.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     type: "website",
     locale: "pt_BR",
+    url: "/",
+    siteName: SITE_NAME,
   },
   twitter: {
-    card: "summary",
-    title: "Matheus Fellipe | Desenvolvedor Backend Java & Fullstack",
-    description:
-      "Portfolio de Matheus Fellipe — desenvolvedor backend Java com Spring Boot, APIs REST, Next.js e TypeScript.",
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
   },
 };
 

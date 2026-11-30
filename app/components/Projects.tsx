@@ -24,7 +24,7 @@ const projects: Array<{
     repoUrl: "https://github.com/mthlima13/ironmind-ai",
     description:
       "Aplicativo Android de treinamento físico que combina registro rápido de séries, planejamento de programas, análise de desempenho e recordes calculados de forma consistente no backend.",
-    screenshot: "/projects/ironfit.png",
+    screenshot: "/projects/ironfit.jpg",
     stack: ["React Native", "Expo", "TypeScript", "Java", "Spring Boot", "MongoDB"],
   },
 ];
