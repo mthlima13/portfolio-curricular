@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { useInView } from "../hooks/useInView";
 import GitHubIcon from "./GitHubIcon";
 
@@ -80,6 +81,11 @@ export default function Contact() {
                 href={link.url}
                 target={link.url.startsWith("mailto") ? undefined : "_blank"}
                 rel={link.url.startsWith("mailto") ? undefined : "noopener noreferrer"}
+                onClick={
+                  link.name === "WhatsApp"
+                    ? () => track("whatsapp_click", { source: "contact" })
+                    : undefined
+                }
                 className={`flex items-center gap-3 px-6 py-4 bg-white border border-(--border) rounded-lg font-semibold transition-all duration-500 card-hover ${link.color} ${
                   inView ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
                 }`}

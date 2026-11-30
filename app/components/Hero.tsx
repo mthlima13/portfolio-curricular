@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { track } from "@vercel/analytics";
 
 export default function Hero() {
   const [mounted, setMounted] = useState(false);
@@ -79,6 +80,17 @@ export default function Hero() {
               >
                 Entre em Contato
               </button>
+              <a
+                href="/curriculo.pdf"
+                download="Curriculo-Matheus-Fellipe.pdf"
+                onClick={() => track("resume_download")}
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-neutral-300 text-neutral-700 rounded-lg font-semibold hover:border-neutral-400 hover:bg-neutral-100 transition-all duration-300"
+              >
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0 0l-4-4m4 4l4-4" />
+                </svg>
+                Currículo
+              </a>
             </div>
           </div>
 

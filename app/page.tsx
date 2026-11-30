@@ -4,6 +4,8 @@ import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import SiteCreation from "./components/SiteCreation";
+import Faq from "./components/Faq";
+import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
@@ -20,6 +22,8 @@ export default function Home() {
         <Skills />
         <Projects />
         <SiteCreation />
+        <Faq />
+        <Testimonials />
         <Contact />
       </main>
       <Footer />

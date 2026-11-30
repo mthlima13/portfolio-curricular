@@ -1,9 +1,28 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { useInView } from "../hooks/useInView";
 
 const WHATSAPP_NUMBER = "5531984009901";
 const DEFAULT_MESSAGE = "Olá! Vi seu portfólio e tenho interesse em um site.";
+
+const steps = [
+  {
+    icon: "💬",
+    title: "Conversa",
+    text: "Você me conta sua ideia, seu negócio e o que precisa. Sem compromisso.",
+  },
+  {
+    icon: "📝",
+    title: "Proposta",
+    text: "Envio o escopo, o prazo e o valor combinado — tudo transparente.",
+  },
+  {
+    icon: "🚀",
+    title: "No ar",
+    text: "Desenvolvo, você acompanha e aprova. Site publicado e funcionando.",
+  },
+];
 
 export default function SiteCreation() {
   const { ref, inView } = useInView<HTMLElement>();
@@ -82,6 +101,29 @@ export default function SiteCreation() {
               ))}
             </div>
 
+            {/* Como funciona */}
+            <div className="mb-10">
+              <h3 className="text-xl md:text-2xl font-bold mb-6">Como funciona</h3>
+              <div className="grid gap-4 sm:grid-cols-3 text-left">
+                {steps.map((step, index) => (
+                  <div
+                    key={step.title}
+                    className="relative bg-white border border-(--border) rounded-xl p-5 pt-7"
+                  >
+                    <span
+                      className="absolute -top-3 left-5 flex h-6 w-6 items-center justify-center rounded-full bg-(--primary) text-white text-xs font-bold"
+                      aria-hidden="true"
+                    >
+                      {index + 1}
+                    </span>
+                    <span className="text-2xl block mb-2" aria-hidden="true">{step.icon}</span>
+                    <h4 className="font-semibold mb-1">{step.title}</h4>
+                    <p className="text-sm text-(--text-muted)">{step.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <p className="text-(--text-muted) mb-8 max-w-2xl mx-auto">
               Me chame no WhatsApp, conte sua ideia e receba uma proposta sem compromisso —
               a conversa é gratuita. 🙂
@@ -90,6 +132,7 @@ export default function SiteCreation() {
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(DEFAULT_MESSAGE)}`}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => track("whatsapp_click", { source: "site_creation" })}
               className="inline-flex items-center gap-3 px-8 py-4 bg-green-500 text-white rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 card-hover"
               aria-label="Chamar no WhatsApp para criar um site"
             >
