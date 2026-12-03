@@ -102,7 +102,15 @@ export default function Hero() {
             }`}
             style={{ transform: `translateY(-${parallaxOffset}px)` }}
           >
-            <div className="relative w-64 h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden shadow-xl">
+            <div className="relative w-64 h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden shadow-xl ring-1 ring-indigo-100 bg-linear-to-br from-indigo-100 via-indigo-50 to-white">
+              <div
+                className="absolute -top-10 -right-10 h-40 w-40 rounded-full bg-indigo-200/60 blur-2xl"
+                aria-hidden="true"
+              />
+              <div
+                className="absolute -bottom-12 -left-12 h-44 w-44 rounded-full bg-violet-200/50 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/curriculo.webp"
                 alt="Foto de Matheus Fellipe Fernandes Lima"
